@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Peshwa Grand | Premium Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-crown"></i> Peshwa Grand
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-extra">
+            <a href="booking.html" class="btn-outline">Book Now</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="fade-up" style="animation-delay: 0.1s">Welcome to Paradise</span>
+            <h1 class="fade-up" style="animation-delay: 0.3s">Experience Unmatched<br>Luxury & Comfort</h1>
+            <p class="fade-up" style="animation-delay: 0.5s">Your perfect gateway to relaxation and indulgence in the heart of the city.</p>
+            <div class="hero-buttons fade-up" style="animation-delay: 0.7s">
+                <a href="#about" class="btn btn-primary">Discover More</a>
+                <a href="rooms.html" class="btn btn-secondary"><i class="fa-solid fa-bed"></i> View Rooms</a>
+            </div>
+        </div>
+        
+        <div class="booking-widget fade-up" style="animation-delay: 0.9s">
+            <form action="booking.html" method="GET">
+                <div class="widget-group">
+                    <label>Check In</label>
+                    <input type="date" name="checkin" required>
+                </div>
+                <div class="widget-group">
+                    <label>Check Out</label>
+                    <input type="date" name="checkout" required>
+                </div>
+                <div class="widget-group">
+                    <label>Guests</label>
+                    <select name="guests">
+                        <option>1 Adult</option>
+                        <option selected>2 Adults</option>
+                        <option>3 Adults</option>
+                        <option>Family</option>
+                    </select>
+                </div>
+                <button type="submit" class="widget-btn">Check Availability <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+        </div>
+    </header>
+
+    <section id="about" class="about-section animate-on-scroll">
+        <div class="about-grid">
+            <div class="about-text">
+                <span class="section-subtitle">Since 1998</span>
+                <h2>Redefining the Meaning of Luxury</h2>
+                <p>Located in the heart of the city, The Peshwa Grand offers an unparalleled experience with top-notch amenities, exquisite dining, and breathtaking views. Whether you are here for business or leisure, we ensure a memorable stay.</p>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-bell-concierge"></i> 24/7 Room Service</li>
+                    <li><i class="fa-solid fa-spa"></i> Luxury Spa & Pool</li>
+                    <li><i class="fa-solid fa-utensils"></i> Fine Dining Restaurant</li>
+                    <li><i class="fa-solid fa-wifi"></i> High-Speed Wi-Fi</li>
+                </ul>
+                <a href="rooms.html" class="btn-link">Explore the Hotel <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="about-image animate-on-scroll" style="background-image: url('bg-about.png');">
+                <div class="image-frame"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="animate-on-scroll">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-crown"></i> Peshwa Grand</h3>
+                <p>Experience the perfect blend of modern luxury and timeless elegance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="booking.html">Book securely</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <p style="margin-top: 1rem;"><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-envelope"></i> info@peshwagrand.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Peshwa Grand. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

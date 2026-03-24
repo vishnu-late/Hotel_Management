@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Peshwa Grand</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-crown"></i> Peshwa Grand
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-extra">
+            <a href="booking.html" class="btn-outline">Book Now</a>
+        </div>
+    </nav>
+
+    <div class="hero-sub" style="background: url('https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Contact Us</h1>
+            <p class="fade-up" style="animation-delay: 0.2s">We are here to assist you with anything you need.</p>
+        </div>
+    </div>
+
+    <section class="contact-section animate-on-scroll">
+        <div class="contact-container">
+            <div class="contact-info animate-on-scroll">
+                <h3>Get in Touch</h3>
+                <p>Have questions? Need to make a special request? Reach out to our dedicated concierge team.</p>
+                <div style="margin-top: 2rem;">
+                    <p style="display: flex; gap: 10px; align-items: center; color: var(--text-dark); margin-bottom: 1rem;"><i class="fa-solid fa-location-dot" style="color: var(--accent-color); font-size: 1.2rem;"></i> Shaniwar Peth, Pune, Maharashtra 411030</p>
+                    <p style="display: flex; gap: 10px; align-items: center; color: var(--text-dark); margin-bottom: 1rem;"><i class="fa-solid fa-phone" style="color: var(--accent-color); font-size: 1.2rem;"></i> +91 20 2553 1234</p>
+                    <p style="display: flex; gap: 10px; align-items: center; color: var(--text-dark);"><i class="fa-solid fa-envelope" style="color: var(--accent-color); font-size: 1.2rem;"></i> info@peshwagrand.com</p>
+                </div>
+                
+                <div class="map-container" style="border-radius: 8px; overflow: hidden; margin-top: 2rem; box-shadow: 0 4px 15px rgba(0,0,0,0.1); height: 300px;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.213962649874!2d73.8542095148927!3d18.51930267323522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c06fd7df6905%3A0x6b4afee1c09eb04f!2sShaniwar%20Wada!5e0!3m2!1sen!2sin!4v1689000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <div class="form-container animate-on-scroll">
+                <h3>Send Us a Message</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name">Full Name</label>
+                        <input type="text" id="contact-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="6" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="animate-on-scroll">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-crown"></i> Peshwa Grand</h3>
+                <p>Experience the perfect blend of modern luxury and timeless elegance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="booking.html">Book securely</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <p style="margin-top: 1rem;"><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-envelope"></i> info@peshwagrand.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Peshwa Grand. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | The Peshwa Grand</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-crown"></i> Peshwa Grand
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="booking.html" class="active">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-extra">
+            <a href="booking.html" class="btn-outline">Book Now</a>
+        </div>
+    </nav>
+
+    <div class="hero-sub" style="background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Book Your Stay</h1>
+            <p class="fade-up" style="animation-delay: 0.2s">Secure your reservation in paradise.</p>
+        </div>
+    </div>
+
+    <section class="booking-section animate-on-scroll">
+        <div class="form-container animate-on-scroll">
+            <h2>Reservation Details</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required placeholder="+1 (555) 000-0000">
+                </div>
+                <div class="form-group">
+                    <label for="room-type">Select Room Type</label>
+                    <select id="room-type" required>
+                        <option value="single">Single Room - $100/night</option>
+                        <option value="double">Double Room - $150/night</option>
+                        <option value="deluxe">Deluxe Room - $250/night</option>
+                        <option value="suite">Presidential Suite - $500/night</option>
+                    </select>
+                </div>
+                <div style="display: flex; gap: 15px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="check-in">Check-in Date</label>
+                        <input type="date" id="check-in" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="check-out">Check-out Date</label>
+                        <input type="date" id="check-out" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">Confirm Booking <i class="fa-solid fa-check"></i></button>
+            </form>
+            <div id="confirmation-message" class="hidden">
+                <i class="fa-solid fa-circle-check" style="font-size: 3rem; color: #166534; margin-bottom: 1rem;"></i>
+                <h3 style="color: #166534;">Booking Confirmed!</h3>
+                <p>Thank you! Your booking details have been successfully received. We look forward to hosting you soon.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="animate-on-scroll">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-crown"></i> Peshwa Grand</h3>
+                <p>Experience the perfect blend of modern luxury and timeless elegance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="booking.html">Book securely</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <p style="margin-top: 1rem;"><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-envelope"></i> info@peshwagrand.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Peshwa Grand. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

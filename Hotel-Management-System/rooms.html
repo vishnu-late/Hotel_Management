@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | The Peshwa Grand</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-crown"></i> Peshwa Grand
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html" class="active">Rooms</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-extra">
+            <a href="booking.html" class="btn-outline">Book Now</a>
+        </div>
+    </nav>
+
+    <div class="hero-sub" style="background: url('https://images.unsplash.com/photo-1542314831-c6a4d14d2325?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Rooms & Suites</h1>
+            <p class="fade-up" style="animation-delay: 0.2s">Experience unparalleled comfort and style.</p>
+        </div>
+    </div>
+
+    <section class="rooms animate-on-scroll">
+        <h2 class="animate-on-scroll">Our Accommodations</h2>
+        <div class="room-grid">
+            <div class="room-card animate-on-scroll">
+                <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="room-info">
+                    <h3>Single Room</h3>
+                    <p class="price">$100 / night</p>
+                    <p>Cozy room for solo travelers with all essential amenities.</p>
+                    <a href="booking.html?room=single" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card animate-on-scroll" style="transition-delay: 0.1s">
+                <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="room-info">
+                    <h3>Double Room</h3>
+                    <p class="price">$150 / night</p>
+                    <p>Spacious room perfect for couples with a beautiful city view.</p>
+                    <a href="booking.html?room=double" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card animate-on-scroll" style="transition-delay: 0.2s">
+                <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="room-info">
+                    <h3>Deluxe Room</h3>
+                    <p class="price">$250 / night</p>
+                    <p>Experience premium comfort with extra space and luxury features.</p>
+                    <a href="booking.html?room=deluxe" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card animate-on-scroll" style="transition-delay: 0.3s">
+                <div class="room-image" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                <div class="room-info">
+                    <h3>Presidential Suite</h3>
+                    <p class="price">$500 / night</p>
+                    <p>The ultimate luxury stay with a separate living area and panoramic views.</p>
+                    <a href="booking.html?room=suite" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="animate-on-scroll">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-crown"></i> Peshwa Grand</h3>
+                <p>Experience the perfect blend of modern luxury and timeless elegance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="booking.html">Book securely</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <p style="margin-top: 1rem;"><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-envelope"></i> info@peshwagrand.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Peshwa Grand. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
